@@ -314,15 +314,6 @@ wheels = [
 ]
 
 [[package]]
-name = "backoff"
-version = "2.2.1"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/47/d7/5bbeb12c44d7c4f2fb5b56abce497eb5ed9f34d85701de869acedd602619/backoff-2.2.1.tar.gz", hash = "sha256:03f829f5bb1923180821643f8753b0502c3b682293992485b0eef2807afa5cba", size = 17001, upload-time = "2022-10-05T19:19:32.061Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/df/73/b6e24bd22e6720ca8ee9a85a0c4a2971af8497d8f3193fa05390cbd46e09/backoff-2.2.1-py3-none-any.whl", hash = "sha256:63579f9a0628e06278f7e47b7d7d5b6ce20dc65c5e96a6f3ca99a6adca0396e8", size = 15148, upload-time = "2022-10-05T19:19:30.546Z" },
-]
-
-[[package]]
 name = "backrefs"
 version = "6.2"
 source = { registry = "https://pypi.org/simple" }
@@ -3851,17 +3842,17 @@ wheels = [
 
 [[package]]
 name = "posthog"
-version = "7.90.0"
+version = "8.17.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "backoff" },
     { name = "distro" },
     { name = "requests" },
     { name = "typing-extensions" },
+    { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5a/5a/8d7ee03fead6f2d43224611811d82f5fca923f0a183bf4c9ee8bb1080487/posthog-7.90.0.tar.gz", hash = "sha256:19c04a52a501428658c74756c8344c601300e18057afa978f709908ede2cf90f", size = 953100, upload-time = "2026-11-13T01:40:33.413Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d5/a0/1f233e8156ccec476e81007b7fcc5d4a6bd4b53d28c90e564a259334bd67/posthog-8.17.4.tar.gz", hash = "sha256:6ef2c416b1ba7ac5691a0d02269a0b98b1f7a58b5621127fdc8bf60f9d65be37", size = 601059, upload-time = "2026-12-15T08:30:05.953Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/40/56/58fefe87fba07d9d2e9ad91022cecdfab20e148fd98aaf4f3d2014d1bb9c/posthog-7.90.0-py3-none-any.whl", hash = "sha256:a27d10d4ab131bae7115939421e2e8d9ad52ce39bb734a4effe4bcf4d8cc6b55", size = 1099312, upload-time = "2026-11-13T01:40:30.861Z" },
+    { url = "https://files.pythonhosted.org/packages/8b/fd/021e833022b3557297331be823f134da34300ae3fdce9c86a8d860642dd0/posthog-8.17.4-py3-none-any.whl", hash = "sha256:13ae939404c57cb42fa394f81df17cb36817246ec5a85fb3605975903074f28c", size = 683972, upload-time = "2026-12-15T08:30:03.833Z" },
 ]
 
 [[package]]
